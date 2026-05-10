@@ -1,0 +1,30 @@
+# Godot 4
+.godot/
+.import/
+
+# Editor
+*.tmp
+*.swp
+*.bak
+*~
+.vscode/
+.idea/
+
+# Exports — keep export_presets.cfg but ignore the built artefacts
+web/index.html
+web/index.js
+web/index.wasm
+web/index.pck
+web/index.audio.worklet.js
+web/index*.png
+web/index*.png.import
+web/index.apple-touch-icon.png
+web/index.icon.png
+
+# Custom user models persisted at runtime (don't ship user uploads in repo)
+user/
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,31 @@
+{
+  "model_path": "res://assets/models/Survivor A Lusth.fbx",
+  "animations": {
+    "idle": "Idle",
+    "walk": "Walking",
+    "run": "Fast Run",
+    "jump": "Jumping",
+    "attack_1": "Standing Melee Attack Horizontal"
+  },
+  "animation_files": [
+    "res://assets/animations/Idle.fbx",
+    "res://assets/animations/Walking.fbx",
+    "res://assets/animations/Fast Run.fbx",
+    "res://assets/animations/Jumping.fbx",
+    "res://assets/animations/Standing Melee Attack Horizontal.fbx"
+  ],
+  "hitboxes": [
+    {
+      "animation_name": "Standing Melee Attack Horizontal",
+      "bone_attachment": "mixamorig:RightHandThumb4",
+      "hitbox_data": {
+        "start_frame": 23,
+        "end_frame": 30,
+        "start_time_sec": 0.7666666666666666,
+        "end_time_sec": 1.0,
+        "box_extents": { "x": 0.62, "y": 0.12, "z": 0.55 },
+        "box_offset": { "x": -0.04, "y": 1.10, "z": 0.26 }
+      }
+    }
+  ]
+}

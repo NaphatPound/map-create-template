@@ -1,0 +1,31 @@
+[gd_scene load_steps=6 format=3 uid="uid://bmaptmpl_player"]
+
+[ext_resource type="Script" path="res://scripts/player_controller.gd" id="1_player"]
+[ext_resource type="Script" path="res://scripts/data_loader.gd" id="2_data"]
+[ext_resource type="Script" path="res://scripts/combat_manager.gd" id="3_combat"]
+[ext_resource type="Script" path="res://scripts/camera_rig.gd" id="4_camrig"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1"]
+radius = 0.4
+height = 1.8
+
+[node name="Player" type="CharacterBody3D"]
+script = ExtResource("1_player")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("CapsuleShape3D_1")
+
+[node name="ModelContainer" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.9, 0)
+
+[node name="DataLoader" type="Node" parent="."]
+script = ExtResource("2_data")
+
+[node name="CombatManager" type="Node" parent="."]
+script = ExtResource("3_combat")
+
+[node name="CameraRig" type="Node3D" parent="."]
+script = ExtResource("4_camrig")
+
+[node name="Camera3D" type="Camera3D" parent="CameraRig"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 5)
